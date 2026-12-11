@@ -11,8 +11,6 @@ g++ -std=c++17 -Wall -Wextra -g *.cpp -o main.exe
 ./main.exe
 ```
 
-Or press `F5` in VS Code — the launch config builds and runs automatically.
-
 ## Configuration
 
 Tune the parameters in `GAConfig.h` (`TARGET_STRING`, `MAX_GENERATIONS`,
