@@ -3,6 +3,7 @@
 #include <random>
 
 inline const std::string TARGET_STRING = "HELLO WORLD";
+inline const int GENE_LENGTH = TARGET_STRING.length();
 inline const std::string ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ ";
 inline int MAX_GENERATIONS = 1000;
 inline int POPULATION_SIZE = 100;

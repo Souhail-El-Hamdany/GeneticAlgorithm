@@ -2,8 +2,8 @@
 #include "GAConfig.h"
 #include <iostream>
 
-GA::GA(int populationSize, int geneLength, double mutationRate, double crossoverRate) 
-    : population(populationSize, geneLength), mutationRate(mutationRate), crossoverRate(crossoverRate) {    }
+GA::GA(int populationSize, double mutationRate, double crossoverRate) 
+    : population(populationSize, GENE_LENGTH), mutationRate(mutationRate), crossoverRate(crossoverRate) {    }
 
 Individual* GA::getBest() {
     return population.getBest();
